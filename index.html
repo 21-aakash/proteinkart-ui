@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProteinKart | Premium Protein Supplements India</title>
+    <meta name="description" content="India's most curated protein supplement marketplace. Shop whey, casein, plant protein from top global brands. AI-powered recommendations. Free delivery.">
+    <meta name="keywords" content="protein, whey protein, supplements, fitness, India, MuscleBlaze, Optimum Nutrition, MyProtein">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ====== NAVBAR ====== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <path d="M14 2L26 8V20L14 26L2 20V8L14 2Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M14 10L20 13V19L14 22L8 19V13L14 10Z" fill="currentColor" opacity="0.3"/>
+                        <circle cx="14" cy="14" r="3" fill="currentColor"/>
+                    </svg>
+                </div>
+                <span class="logo-text">PROTEINKART</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#products" class="nav-link">Catalog</a>
+                <a href="#brands" class="nav-link">Brands</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#agent" class="btn-nav-cta">
+                    <span class="cta-pulse"></span>
+                    Talk to AI Agent
+                </a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ====== HERO ====== -->
+    <header class="hero" id="hero">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-gradient-orb hero-orb-1"></div>
+        <div class="hero-gradient-orb hero-orb-2"></div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Trusted by 10,000+ Athletes
+                </div>
+                <h1>The Gold Standard<br>of <em>Human Fuel</em></h1>
+                <p class="hero-subtitle">India's most curated protein marketplace — powered by AI. Premium brands, lab-tested purity, and an intelligent agent that knows your goals.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn-primary" id="heroShopBtn">
+                        <span>Explore Catalog</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#agent" class="btn-secondary">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M9 5V9L12 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        <span>Meet the Agent</span>
+                    </a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-avatars">
+                        <div class="avatar" style="background: #d4af37;">A</div>
+                        <div class="avatar" style="background: #2ecc71;">R</div>
+                        <div class="avatar" style="background: #3498db;">S</div>
+                        <div class="avatar" style="background: #e74c3c;">M</div>
+                        <div class="avatar" style="background: #9b59b6;">K</div>
+                    </div>
+                    <p>Join <strong>10,247</strong> happy customers this month</p>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <img src="hero_protein.png" alt="Premium Protein Supplements" class="hero-img" id="heroImg">
+                    <div class="hero-float-card card-rating">
+                        <div class="float-card-icon">⭐</div>
+                        <div>
+                            <strong>4.8 / 5.0</strong>
+                            <span>12k+ Reviews</span>
+                        </div>
+                    </div>
+                    <div class="hero-float-card card-delivery">
+                        <div class="float-card-icon">🚀</div>
+                        <div>
+                            <strong>Free Delivery</strong>
+                            <span>On orders ₹999+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ====== STATS TICKER ====== -->
+    <section class="stats-ticker">
+        <div class="stats-inner">
+            <div class="stat-item">
+                <span class="stat-number" data-target="20">0</span>
+                <span class="stat-label">Premium Products</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="12">0</span><span class="stat-suffix">K+</span>
+                <span class="stat-label">Orders Delivered</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="15">0</span>
+                <span class="stat-label">Global Brands</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="99">0</span><span class="stat-suffix">%</span>
+                <span class="stat-label">Purity Certified</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== PRODUCT CATALOG ====== -->
+    <section id="products" class="products">
+        <div class="section-header">
+            <span class="section-tag">The Collection</span>
+            <h2>Curated for <em>Performance</em></h2>
+            <p>Every product hand-selected, lab-verified, and backed by thousands of athlete reviews.</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" id="filterBar">
+            <button class="filter-chip active" data-filter="all">All Products</button>
+            <button class="filter-chip" data-filter="whey">Whey</button>
+            <button class="filter-chip" data-filter="isolate">Isolate</button>
+            <button class="filter-chip" data-filter="casein">Casein</button>
+            <button class="filter-chip" data-filter="plant">Plant</button>
+            <button class="filter-chip" data-filter="blend">Blend</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products injected by JS -->
+        </div>
+
+        <div class="product-actions-center">
+            <button class="btn-load-more" id="loadMoreBtn">
+                Load More Products
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3V13M8 13L4 9M8 13L12 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- ====== PRODUCT DETAIL MODAL ====== -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImg" src="" alt="Product">
+                </div>
+                <div class="modal-details">
+                    <span class="modal-brand" id="modalBrand"></span>
+                    <h2 id="modalName"></h2>
+                    <div class="modal-rating" id="modalRating"></div>
+                    <p class="modal-description" id="modalDesc"></p>
+                    <div class="modal-specs" id="modalSpecs"></div>
+                    <div class="modal-price-row">
+                        <span class="modal-price" id="modalPrice"></span>
+                        <span class="modal-stock" id="modalStock"></span>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-primary modal-order-btn" id="modalOrderBtn">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3H5L7 13H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="16" r="1" fill="currentColor"/><circle cx="14" cy="16" r="1" fill="currentColor"/><path d="M5 5H16L15 11H6L5 5Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                            Order via AI Agent
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== BRANDS ====== -->
+    <section id="brands" class="brands-section">
+        <div class="section-header">
+            <span class="section-tag">Partners</span>
+            <h2>Brands We <em>Trust</em></h2>
+            <p>Only the world's finest make it to our shelf.</p>
+        </div>
+        <div class="brands-marquee">
+            <div class="marquee-track" id="marqueeTrack">
+                <div class="brand-logo-card">Optimum Nutrition</div>
+                <div class="brand-logo-card">MuscleBlaze</div>
+                <div class="brand-logo-card">MyProtein</div>
+                <div class="brand-logo-card">Nakpro</div>
+                <div class="brand-logo-card">BSN</div>
+                <div class="brand-logo-card">Dymatize</div>
+                <div class="brand-logo-card">OZiva</div>
+                <div class="brand-logo-card">MuscleTech</div>
+                <div class="brand-logo-card">Scitec</div>
+                <div class="brand-logo-card">GNC</div>
+                <!-- Duplicate for seamless loop -->
+                <div class="brand-logo-card">Optimum Nutrition</div>
+                <div class="brand-logo-card">MuscleBlaze</div>
+                <div class="brand-logo-card">MyProtein</div>
+                <div class="brand-logo-card">Nakpro</div>
+                <div class="brand-logo-card">BSN</div>
+                <div class="brand-logo-card">Dymatize</div>
+                <div class="brand-logo-card">OZiva</div>
+                <div class="brand-logo-card">MuscleTech</div>
+                <div class="brand-logo-card">Scitec</div>
+                <div class="brand-logo-card">GNC</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== HOW IT WORKS ====== -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-header">
+            <span class="section-tag">The Process</span>
+            <h2>How <em>ProteinKart</em> Works</h2>
+            <p>Three steps to your perfect supplement stack — powered by AI.</p>
+        </div>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-number">01</div>
+                <div class="step-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/><path d="M15 20L18 23L25 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <h3>Chat with Our Agent</h3>
+                <p>Tell our AI agent your fitness goals, dietary needs, and budget. It understands context and remembers your preferences across the conversation.</p>
+            </div>
+            <div class="step-connector">
+                <svg width="60" height="4" viewBox="0 0 60 4"><line x1="0" y1="2" x2="60" y2="2" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/></svg>
+            </div>
+            <div class="step-card">
+                <div class="step-number">02</div>
+                <div class="step-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="4" stroke="currentColor" stroke-width="2"/><path d="M14 15H26M14 20H22M14 25H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+                <h3>Get Smart Recommendations</h3>
+                <p>The agent searches, filters, and compares products across brands — delivering personalized picks with full nutrition breakdowns and reviews.</p>
+            </div>
+            <div class="step-connector">
+                <svg width="60" height="4" viewBox="0 0 60 4"><line x1="0" y1="2" x2="60" y2="2" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/></svg>
+            </div>
+            <div class="step-card">
+                <div class="step-number">03</div>
+                <div class="step-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M12 28L8 32V12C8 10.8954 8.89543 10 10 10H30C31.1046 10 32 10.8954 32 12V26C32 27.1046 31.1046 28 30 28H12Z" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="19" r="2" fill="currentColor"/><circle cx="22" cy="19" r="2" fill="currentColor"/><circle cx="28" cy="19" r="2" fill="currentColor"/></svg>
+                </div>
+                <h3>Order & Get Confirmation</h3>
+                <p>Place your order through the agent with a single message. Receive instant email confirmation with tracking details and delivery ETA.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TESTIMONIALS ====== -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-header">
+            <span class="section-tag">Real Stories</span>
+            <h2>What Athletes <em>Say</em></h2>
+            <p>Don't just take our word for it.</p>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"The AI agent recommended exactly the right isolate for my lactose intolerance. Ordering was literally one message. Mind blown."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #d4af37, #f4e1a1);">R</div>
+                    <div>
+                        <strong>Rahul Sharma</strong>
+                        <span>Competitive Bodybuilder, Mumbai</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card featured">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"I asked for plant-based protein under ₹1500 with good taste — the agent found OZiva in seconds. The whole experience feels like chatting with a nutrition expert."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">P</div>
+                    <div>
+                        <strong>Priya Deshmukh</strong>
+                        <span>CrossFit Athlete, Pune</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p>"Finally a protein store that's not overwhelming. The curated selection and the AI-powered search saved me hours of comparison."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #3498db, #2980b9);">A</div>
+                    <div>
+                        <strong>Arjun Mehta</strong>
+                        <span>Marathon Runner, Delhi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== AI AGENT CTA ====== -->
+    <section id="agent" class="agent-cta">
+        <div class="agent-cta-bg">
+            <img src="section_bg.png" alt="" class="agent-bg-img">
+        </div>
+        <div class="agent-cta-inner">
+            <div class="agent-cta-content">
+                <span class="section-tag light">Powered by MCP</span>
+                <h2>Your Personal<br>Nutrition <em>Agent</em></h2>
+                <p>Our AI agent connects to the ProteinKart catalog through the Model Context Protocol. Ask anything — from "best whey under ₹2000" to "order 2 units of chocolate casein" — and it handles the rest.</p>
+                <div class="agent-features">
+                    <div class="agent-feature">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.2"/></svg>
+                        Multi-turn conversations
+                    </div>
+                    <div class="agent-feature">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.2"/></svg>
+                        Smart filtering & search
+                    </div>
+                    <div class="agent-feature">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.2"/></svg>
+                        One-message ordering
+                    </div>
+                    <div class="agent-feature">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2L12.5 7.5L18 8.5L14 12.5L15 18L10 15.5L5 18L6 12.5L2 8.5L7.5 7.5L10 2Z" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.2"/></svg>
+                        Email confirmations
+                    </div>
+                </div>
+                <a href="#" class="btn-primary agent-btn" onclick="alert('Connect to the ProteinKart MCP server in your AI client (Claude, Gemini, Antigravity) to start chatting!'); return false;">
+                    <span>Start a Conversation</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+            </div>
+            <div class="agent-cta-visual">
+                <div class="chat-mockup">
+                    <div class="chat-header">
+                        <div class="chat-dot green"></div>
+                        <span>ProteinKart Agent</span>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="chat-msg user">Show me whey proteins under ₹2000</div>
+                        <div class="chat-msg agent">
+                            Found 3 options for you! Here's the best rated:<br>
+                            <strong>Raw Whey Protein</strong> by MuscleBlaze<br>
+                            ₹999 · 4.3★ · 24g protein/serving<br>
+                            <em>Shall I order this for you?</em>
+                        </div>
+                        <div class="chat-msg user">Yes, 2 units please. Name: Rahul, email: rahul@test.com</div>
+                        <div class="chat-msg agent">
+                            ✅ Order placed! Order #1047<br>
+                            Total: ₹1,998<br>
+                            Confirmation email sent!
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <span>Ask anything about protein...</span>
+                        <div class="chat-send-btn">→</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== NEWSLETTER ====== -->
+    <section class="newsletter">
+        <div class="newsletter-inner">
+            <div class="newsletter-content">
+                <h3>Stay in the Loop</h3>
+                <p>Get notified about new product drops, exclusive deals, and nutrition tips from our AI agent.</p>
+            </div>
+            <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); document.getElementById('newsletterSuccess').style.display='flex'; this.style.display='none';">
+                <input type="email" placeholder="your@email.com" required id="newsletterEmail">
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+            <div class="newsletter-success" id="newsletterSuccess" style="display:none;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>You're in! Welcome to the tribe.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col footer-brand">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                            <path d="M14 2L26 8V20L14 26L2 20V8L14 2Z" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="14" cy="14" r="3" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">PROTEINKART</span>
+                </div>
+                <p>India's most curated AI-powered protein marketplace. Built with MCP, served with excellence.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                    <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Products</h4>
+                <a href="#products">Whey Protein</a>
+                <a href="#products">Isolate</a>
+                <a href="#products">Casein</a>
+                <a href="#products">Plant Protein</a>
+                <a href="#products">Blends</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#brands">Our Brands</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#agent">AI Agent</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <a href="#">Shipping & Delivery</a>
+                <a href="#">Returns Policy</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ProteinKart India. Crafted for Excellence. Powered by <strong>MCP + Google ADK</strong>.</p>
+        </div>
+    </footer>
+
+    <!-- ====== BACK TO TOP ====== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 16V4M10 4L5 9M10 4L15 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+</html>
